@@ -10,8 +10,7 @@
  * no necesita cambios siempre que el endpoint acepte POST con JSON.
  */
 (function () {
-  // var DESTINATARIO = 'pedrofdezs01@gmail.com';
-  var DESTINATARIO = 'p.fernandez@qfortum.es';
+  var DESTINATARIO = 'info@qfortum.es';
   var ENDPOINT = 'https://formsubmit.co/ajax/' + DESTINATARIO;
 
   var form = document.getElementById('qf-contacto-form');

@@ -26,7 +26,8 @@ Lo de esta lista necesita datos, accesos o decisiones tuyas.
 
 ## 3. Contenido que conviene escribir con vuestro criterio
 
-- [ ] **Ampliar cada página de servicio a ~900–1.500 palabras.** He añadido FAQ (4 preguntas por página, con respuestas genéricas y comprobables sobre las normas), pero falta la parte propia: cómo trabajáis paso a paso, cuánto dura un proyecto típico, qué se entrega y errores habituales de los clientes.
+- [ ] **Revisar el borrador de contenido añadido el 2026-11-30.** Cada página de servicio tiene ahora "Cómo se desarrolla un proyecto" y "Errores habituales", redactados de forma genérica a partir de la propia norma, sin plazos, cifras ni clientes. Hay que revisar que el tono y los datos normativos (artículos del RGPD, clases EXC, etc.) son los que queréis, y completar con vuestra experiencia real.
+- [ ] **Ampliar cada página de servicio a ~900–1.500 palabras.** Calidad y medio ambiente ya superan las 1.000; riesgos laborales, protección de datos y alimentaria rondan las 750. He añadido FAQ (4 preguntas por página, con respuestas genéricas y comprobables sobre las normas), pero falta la parte propia: cómo trabajáis paso a paso, cuánto dura un proyecto típico, qué se entrega y errores habituales de los clientes.
 - [ ] **Blog o recursos:** coste de certificarse en ISO 9001, plazos, subvenciones disponibles, diferencias entre normas, cómo preparar una auditoría de certificación.
 - [ ] **Páginas por servicio y zona**, sin repetir el mismo texto en todas.
 - [ ] **Imágenes reales:** el hero y las fotos de sectores parecen de banco de imágenes o generadas. Fotos reales del equipo y de proyectos refuerzan la confianza. Si las cambias, mantén el tamaño (hero 1200×760, sectores 800×380) y el formato WebP.
@@ -43,8 +44,8 @@ Lo de esta lista necesita datos, accesos o decisiones tuyas.
 
 ## 5. Decisiones pendientes
 
-- [ ] **`/legal.html`:** ahora está indexable. Puedes dejarlo así o añadir `<meta name="robots" content="noindex, follow">`. Solo tiene sentido si no quieres que aparezca en Google.
-- [ ] **Formulario de contacto:** en `contacto.js` el destinatario es `p.fernandez@qfortum.es`, mientras que el README dice `info@qfortum.es` y queda una línea comentada con un Gmail personal. Conviene unificar y borrar la línea comentada.
+- [x] **`/legal.html`:** hecho (2026-11-30). Lleva `noindex, follow`. Tras publicar, Google la irá sacando del índice.
+- [x] **Formulario de contacto:** hecho (2026-11-30). El destinatario es `info@qfortum.es` (coincide con el README) y se ha borrado la línea con el Gmail personal, que estaba visible en producción. **Falta:** en el primer envío desde el dominio publicado, FormSubmit mandará un correo de activación a `info@qfortum.es`; hay que pulsar el enlace una vez.
 - [ ] **README:** actualizar el apartado "Pendiente" cuando completes lo anterior.
 
 ---
