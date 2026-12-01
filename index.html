@@ -119,21 +119,151 @@
     </div>
   </div>
 
-  <!-- NORMAS -->
-  <div class="qf-sec" style="width: 100%; display: flex; justify-content: center; padding: 56px 32px; box-sizing: border-box; background: #ffffff;">
-    <div style="width: 100%; max-width: 1000px; text-align: center;">
-      <h2 style="font-size: clamp(22px, 2.6vw, 28px); font-weight: 700; color: #16232b; margin: 0 0 12px;">Normas y certificaciones en las que te ayudamos</h2>
-      <p style="font-size: 15.5px; color: #5b6b74; line-height: 1.6; margin: 0 auto 28px; max-width: 680px;">Consultoría ISO en Almería y en toda España: implantamos y mantenemos sistemas de gestión para que tu empresa cumpla la norma y esté lista para certificarse.</p>
-      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-        <a href="sistema-calidad.html#iso9001" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">ISO 9001</a>
-        <a href="sistema-calidad.html#une1090" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">UNE-EN 1090</a>
-        <a href="sistema-calidad.html#rd163" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">RD 163/2019</a>
-        <a href="sistema-medioambiente.html#iso14001" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">ISO 14001</a>
-        <a href="sistema-medioambiente.html#iso50001" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">ISO 50001</a>
-        <a href="sistema-medioambiente.html#huella" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">Huella de carbono</a>
-        <a href="sistema-riesgos-laborales.html#iso45001" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">ISO 45001</a>
-        <a href="sistema-proteccion-datos.html#rgpd" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">RGPD</a>
-        <a href="sistema-alimentario.html#normas" style="background: #ffffff; border: 1px solid #d6dde1; border-radius: 999px; padding: 9px 18px; font-size: 14px; font-weight: 600; color: #0d9488;">APPCC, ISO 22000, IFS, BRC</a>
+  <!-- NORMAS (pestañas por ámbito) -->
+  <div id="normas" class="qf-sec" style="width: 100%; display: flex; justify-content: center; padding: 88px 32px; box-sizing: border-box; background: #f4f8f8; border-top: 1px solid #e7ebee;">
+    <div style="width: 100%; max-width: 1120px;">
+      <div style="text-align: center; margin-bottom: 36px;">
+        <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: #0f766e; margin-bottom: 12px;">NORMAS Y CERTIFICACIONES</div>
+        <h2 style="font-size: clamp(24px, 3vw, 34px); font-weight: 700; color: #16232b; margin: 0 0 14px;">Normas y certificaciones en las que te ayudamos</h2>
+        <p style="font-size: 16px; color: #5b6b74; line-height: 1.6; margin: 0 auto; max-width: 680px;">Consultoría ISO en Almería y en toda España: implantamos y mantenemos sistemas de gestión para que tu empresa cumpla la norma y esté lista para certificarse.</p>
+      </div>
+
+      <div role="tablist" aria-label="Normas por ámbito" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 24px;">
+        <button type="button" class="qf-tab" role="tab" id="qf-tab-calidad" aria-controls="qf-panel-calidad" aria-selected="true">Calidad <span class="qf-tab-count" aria-hidden="true">3</span></button>
+        <button type="button" class="qf-tab" role="tab" id="qf-tab-medio" aria-controls="qf-panel-medio" aria-selected="false" tabindex="-1">Medio ambiente <span class="qf-tab-count" aria-hidden="true">3</span></button>
+        <button type="button" class="qf-tab" role="tab" id="qf-tab-seguridad" aria-controls="qf-panel-seguridad" aria-selected="false" tabindex="-1">Seguridad y salud <span class="qf-tab-count" aria-hidden="true">1</span></button>
+        <button type="button" class="qf-tab" role="tab" id="qf-tab-datos" aria-controls="qf-panel-datos" aria-selected="false" tabindex="-1">Protección de datos <span class="qf-tab-count" aria-hidden="true">1</span></button>
+        <button type="button" class="qf-tab" role="tab" id="qf-tab-alimentacion" aria-controls="qf-panel-alimentacion" aria-selected="false" tabindex="-1">Alimentación <span class="qf-tab-count" aria-hidden="true">4</span></button>
+      </div>
+
+      <div class="qf-norma-box" style="background: #ffffff; border: 1px solid #e7ebee; border-radius: 16px; padding: 32px; box-shadow: 0 1px 3px rgba(15, 43, 56, 0.06);">
+
+        <div class="qf-tabpanel" role="tabpanel" id="qf-panel-calidad" aria-labelledby="qf-tab-calidad" tabindex="0">
+          <div class="qf-norma-head" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: #e6f5f3; display: flex; align-items: center; justify-content: center;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"></path><path d="M5 7h14"></path><path d="M5 7 2 13a3 3 0 0 0 6 0z"></path><path d="M19 7l-3 6a3 3 0 0 0 6 0z"></path><path d="M9 21h6"></path></svg>
+              </div>
+              <h3 style="font-size: 19px; font-weight: 700; color: #16232b; margin: 0;">Calidad</h3>
+            </div>
+            <a href="sistema-calidad.html" style="font-size: 14.5px; font-weight: 600; color: #0f766e;">Todo sobre Calidad <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="qf-grid-3" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+            <a href="sistema-calidad.html#iso9001" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">ISO 9001</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Gestiona de forma continua productos y servicios, buscando la eficiencia en los procesos.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-calidad.html#une1090" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">UNE-EN 1090</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Garantiza la calidad de los productos de metal, sobre todo para empresas que venden en la UE.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-calidad.html#rd163" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">RD 163/2019</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Control de producción obligatorio en todas las plantas de hormigón de España.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="qf-tabpanel" role="tabpanel" id="qf-panel-medio" aria-labelledby="qf-tab-medio" tabindex="0" hidden>
+          <div class="qf-norma-head" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: #e6f5f3; display: flex; align-items: center; justify-content: center;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-7 7-11 4 4 7 7 7 11a7 7 0 0 1-7 7z"></path><path d="M11 20c0-6 3-9 6-11"></path></svg>
+              </div>
+              <h3 style="font-size: 19px; font-weight: 700; color: #16232b; margin: 0;">Medio ambiente</h3>
+            </div>
+            <a href="sistema-medioambiente.html" style="font-size: 14.5px; font-weight: 600; color: #0f766e;">Todo sobre Medio ambiente <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="qf-grid-3" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+            <a href="sistema-medioambiente.html#iso14001" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">ISO 14001</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Gestión del riesgo medioambiental de la organización y mejora continua de sus procesos.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-medioambiente.html#iso50001" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">ISO 50001</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Gestión y cálculo de la energía que se consume, mejorando la eficiencia e impulsando el ahorro.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-medioambiente.html#huella" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">Huella de carbono</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Cálculo de las emisiones de gases de efecto invernadero según ISO 14064 y GHG Protocol.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="qf-tabpanel" role="tabpanel" id="qf-panel-seguridad" aria-labelledby="qf-tab-seguridad" tabindex="0" hidden>
+          <div class="qf-norma-head" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: #e6f5f3; display: flex; align-items: center; justify-content: center;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6z"></path><path d="M9.5 12l1.8 1.8L14.8 10"></path></svg>
+              </div>
+              <h3 style="font-size: 19px; font-weight: 700; color: #16232b; margin: 0;">Seguridad y salud</h3>
+            </div>
+            <a href="sistema-riesgos-laborales.html" style="font-size: 14.5px; font-weight: 600; color: #0f766e;">Todo sobre Seguridad y salud <span aria-hidden="true">→</span></a>
+          </div>
+          <a href="sistema-riesgos-laborales.html#iso45001" class="qf-norma-card qf-norma-wide" style="display: flex; align-items: center; gap: 28px; padding: 24px 26px; border-radius: 12px; background: #f7f9fa;">
+            <div style="font-size: 26px; font-weight: 700; color: #16232b; white-space: nowrap;">ISO 45001</div>
+            <div style="font-size: 15px; color: #5b6b74; line-height: 1.6; flex: 1;">Marco de referencia para prevenir lesiones y el deterioro de la salud de los trabajadores, minimizando los riesgos de que ocurran.</div>
+            <div style="font-size: 14px; font-weight: 600; color: #0f766e; white-space: nowrap;">Ver en detalle <span aria-hidden="true">→</span></div>
+          </a>
+        </div>
+
+        <div class="qf-tabpanel" role="tabpanel" id="qf-panel-datos" aria-labelledby="qf-tab-datos" tabindex="0" hidden>
+          <div class="qf-norma-head" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: #e6f5f3; display: flex; align-items: center; justify-content: center;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+              </div>
+              <h3 style="font-size: 19px; font-weight: 700; color: #16232b; margin: 0;">Protección de datos</h3>
+            </div>
+            <a href="sistema-proteccion-datos.html" style="font-size: 14.5px; font-weight: 600; color: #0f766e;">Todo sobre Protección de datos <span aria-hidden="true">→</span></a>
+          </div>
+          <a href="sistema-proteccion-datos.html#rgpd" class="qf-norma-card qf-norma-wide" style="display: flex; align-items: center; gap: 28px; padding: 24px 26px; border-radius: 12px; background: #f7f9fa;">
+            <div style="font-size: 26px; font-weight: 700; color: #16232b; white-space: nowrap;">RGPD</div>
+            <div style="font-size: 15px; color: #5b6b74; line-height: 1.6; flex: 1;">Confidencialidad de la información de trabajadores, clientes y proveedores, y cómo se trata en cada proceso de la empresa.</div>
+            <div style="font-size: 14px; font-weight: 600; color: #0f766e; white-space: nowrap;">Ver en detalle <span aria-hidden="true">→</span></div>
+          </a>
+        </div>
+
+        <div class="qf-tabpanel" role="tabpanel" id="qf-panel-alimentacion" aria-labelledby="qf-tab-alimentacion" tabindex="0" hidden>
+          <div class="qf-norma-head" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px;">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div style="width: 44px; height: 44px; border-radius: 50%; background: #e6f5f3; display: flex; align-items: center; justify-content: center;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.2"></circle></svg>
+              </div>
+              <h3 style="font-size: 19px; font-weight: 700; color: #16232b; margin: 0;">Alimentación</h3>
+            </div>
+            <a href="sistema-alimentario.html" style="font-size: 14.5px; font-weight: 600; color: #0f766e;">Todo sobre Alimentación <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="qf-grid-4" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+            <a href="sistema-alimentario.html#normas" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">APPCC</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Sistema preventivo que identifica y controla los peligros físicos, químicos y biológicos.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-alimentario.html#normas" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">ISO 22000</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Requisitos de un sistema de gestión de la inocuidad alimentaria.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-alimentario.html#normas" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">IFS</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Auditoría para fabricantes y proveedores: calidad, seguridad del producto y trazabilidad.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+            <a href="sistema-alimentario.html#normas" class="qf-norma-card" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 12px; background: #f7f9fa;">
+              <div style="font-size: 21px; font-weight: 700; color: #16232b;">BRC</div>
+              <div style="font-size: 14.5px; color: #5b6b74; line-height: 1.6; flex: 1;">Estándar del British Retail Consortium, desde la producción hasta la distribución.</div>
+              <div style="font-size: 14px; font-weight: 600; color: #0f766e;">Ver en detalle <span aria-hidden="true">→</span></div>
+            </a>
+          </div>
+        </div>
+
       </div>
     </div>
   </div>
@@ -383,6 +513,34 @@
   });
   menu.addEventListener('click', function (e) {
     if (e.target.tagName === 'A') menu.style.display = 'none';
+  });
+})();
+</script>
+<script>
+/* Normas: pestañas por ámbito (patrón WAI-ARIA tabs: clic, flechas, Inicio/Fin). */
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.qf-tab'));
+  if (!tabs.length) return;
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab, false); });
+    tab.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      else if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === 'Home') next = tabs[0];
+      else if (e.key === 'End') next = tabs[tabs.length - 1];
+      if (next) { e.preventDefault(); select(next, true); }
+    });
   });
 })();
 </script>

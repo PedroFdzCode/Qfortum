@@ -15,3 +15,18 @@ a:hover { color: #0f766e; }
 @media (min-width: 901px) {
   .qf-mobile-menu { display: none !important; }
 }
+
+/* Normas: pestañas por ámbito */
+.qf-tab { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; border: 1px solid #d6dde1; background: #ffffff; color: #16232b; font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.qf-tab:hover { border-color: #0d9488; }
+.qf-tab[aria-selected="true"] { background: #0f766e; border-color: #0f766e; color: #ffffff; }
+.qf-tab:focus-visible, .qf-tabpanel:focus-visible { outline: 2px solid #0d9488; outline-offset: 3px; }
+.qf-tab-count { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #e6f5f3; color: #0f766e; }
+.qf-tab[aria-selected="true"] .qf-tab-count { background: rgba(255, 255, 255, 0.2); color: #ffffff; }
+.qf-norma-card { transition: background .2s ease; }
+.qf-norma-card:hover { background: #e6f5f3 !important; }
+@media (max-width: 900px) {
+  .qf-norma-box { padding: 20px !important; }
+  .qf-norma-head, .qf-norma-wide { flex-direction: column !important; align-items: flex-start !important; gap: 12px !important; }
+  .qf-norma-wide > div { white-space: normal !important; }
+}
